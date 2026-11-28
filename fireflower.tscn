@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bmgcqycgu8je3"]
 
+[ext_resource type="Script" uid="uid://dtogdwsrmnhhx" path="res://fireflower.gd" id="1_b6cku"]
 [ext_resource type="Texture2D" uid="uid://co6tqd3oiqhsd" path="res://assets/sprites/enemy-Sheet.png" id="1_kg11e"]
 [ext_resource type="PackedScene" uid="uid://crtqvd8r2numy" path="res://killzone.tscn" id="2_1oarm"]
 
@@ -58,10 +59,11 @@ size = Vector2(16, 17.5)
 
 [node name="fireflower" type="Node2D" unique_id=4977065]
 scale = Vector2(0.8399986, 0.7999996)
+script = ExtResource("1_b6cku")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1928940533]
-position = Vector2(0.99999994, -16)
-scale = Vector2(1.7600012, 1.999999)
+position = Vector2(1.1904782, -16.125)
+scale = Vector2(1.7600012, 2.015625)
 sprite_frames = SubResource("SpriteFrames_u8w0m")
 animation = &"idle"
 autoplay = "idle"
@@ -73,3 +75,11 @@ frame_progress = 0.06500987
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1910670314]
 position = Vector2(0, -10.75)
 shape = SubResource("RectangleShape2D_u8w0m")
+
+[node name="raycast_right" type="RayCast2D" parent="." unique_id=1105049743]
+position = Vector2(0, -8.750004)
+target_position = Vector2(13.095259, 0)
+
+[node name="raycast_left" type="RayCast2D" parent="." unique_id=2142383403]
+position = Vector2(0, -8.750004)
+target_position = Vector2(-11.904781, 0)
