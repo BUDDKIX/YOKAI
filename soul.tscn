@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dass5r6hifg3w" path="res://assets/sprites/soul idle animationspritesheet.png" id="1_7iwn2"]
 [ext_resource type="Script" uid="uid://boovyv66tu0p1" path="res://scripts/soul.gd" id="1_nq8dp"]
+[ext_resource type="Texture2D" uid="uid://dn4v6esl0l2fj" path="res://assets/sprites/soul jumpingt.png" id="3_bx6qs"]
 [ext_resource type="Texture2D" uid="uid://cpiafk736kn4y" path="res://assets/sprites/soul walking animationt.png" id="3_nmvwf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7iwn2"]
@@ -19,6 +20,26 @@ region = Rect2(64, 0, 32, 32)
 [sub_resource type="AtlasTexture" id="AtlasTexture_bx6qs"]
 atlas = ExtResource("1_7iwn2")
 region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2715"]
+atlas = ExtResource("3_bx6qs")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6se05"]
+atlas = ExtResource("3_bx6qs")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77m7w"]
+atlas = ExtResource("3_bx6qs")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1r0f8"]
+atlas = ExtResource("3_bx6qs")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ifvmp"]
+atlas = ExtResource("3_bx6qs")
+region = Rect2(128, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ln5o6"]
 atlas = ExtResource("3_nmvwf")
@@ -57,6 +78,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_s2715")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6se05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77m7w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1r0f8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ifvmp")
+}],
+"loop": 1,
+"name": &"jumping",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_ln5o6")
 }, {
 "duration": 1.0,
@@ -84,7 +125,6 @@ script = ExtResource("1_nq8dp")
 position = Vector2(1, -16)
 sprite_frames = SubResource("SpriteFrames_u8w0m")
 animation = &"walking"
-frame_progress = 0.29934463
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=209263253]
 position = Vector2(1, -14)

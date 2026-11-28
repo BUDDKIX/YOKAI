@@ -33,9 +33,14 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 	#walking-animation
-	if is_on_floor() and abs(velocity.x) > 1.0:
-		if anim.animation != "walking":
+	if is_on_floor():
+		if direction == 0:
+			anim.play("idle")
+		else:
 			anim.play("walking")
 	else:
-		if anim.animation != "idle":
-			anim.play("idle")
+		anim.play("jumping")
+		
+			
+			
+	
