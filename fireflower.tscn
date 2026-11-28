@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bmgcqycgu8je3"]
+
+[ext_resource type="Texture2D" uid="uid://co6tqd3oiqhsd" path="res://assets/sprites/enemy-Sheet.png" id="1_kg11e"]
+[ext_resource type="PackedScene" uid="uid://crtqvd8r2numy" path="res://killzone.tscn" id="2_1oarm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1oarm"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b6cku"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iedbe"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcw15"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r85lb"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k6cjr"]
+atlas = ExtResource("1_kg11e")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u8w0m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1oarm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b6cku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iedbe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tcw15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r85lb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k6cjr")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8w0m"]
+size = Vector2(16, 17.5)
+
+[node name="fireflower" type="Node2D" unique_id=4977065]
+scale = Vector2(0.8399986, 0.7999996)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1928940533]
+position = Vector2(0.99999994, -16)
+scale = Vector2(1.7600012, 1.999999)
+sprite_frames = SubResource("SpriteFrames_u8w0m")
+animation = &"idle"
+autoplay = "idle"
+frame = 5
+frame_progress = 0.06500987
+
+[node name="killzone" parent="." unique_id=1562609812 instance=ExtResource("2_1oarm")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1910670314]
+position = Vector2(0, -10.75)
+shape = SubResource("RectangleShape2D_u8w0m")
