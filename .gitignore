@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+addons/godot_super-wakatime/
+addons/godot-git-plugin/
+export.cfg
+export_presets.cfg
+*.translation
+.DS_Store
+Thumbs.db
