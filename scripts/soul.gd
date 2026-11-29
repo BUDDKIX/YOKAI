@@ -41,6 +41,8 @@ func _physics_process(delta: float) -> void:
 	else:
 		anim.play("jumping")
 		
+		
+		
 			
 			
 	
