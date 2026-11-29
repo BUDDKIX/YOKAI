@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5kstiamljn42"
-path="res://.godot/imported/spirte sheet.png-10b46c4472a08bb97b7244ed0ded64ae.ctex"
+uid="uid://cpg320dml0eqb"
+path="res://.godot/imported/escape.png-a9a1541e7d3e2a6570077de611e73af2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/spirte sheet.png"
-dest_files=["res://.godot/imported/spirte sheet.png-10b46c4472a08bb97b7244ed0ded64ae.ctex"]
+source_file="res://assets/sprites/escape.png"
+dest_files=["res://.godot/imported/escape.png-a9a1541e7d3e2a6570077de611e73af2.ctex"]
 
 [params]
 

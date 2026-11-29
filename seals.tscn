@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c2737kf3dlgs4"]
 
 [ext_resource type="FontFile" uid="uid://dwm5napf7sy8l" path="res://fonts/PixelOperator8.ttf" id="1_c1ykx"]
-[ext_resource type="Texture2D" uid="uid://nm86vqo1p3fr" path="res://assets/sprites/sosealst.png" id="2_c1ykx"]
+[ext_resource type="Texture2D" uid="uid://bbhrp505bkovq" path="res://assets/sprites/sosealst.png" id="2_c1ykx"]
 
 [node name="seals" type="Control" unique_id=2086847029]
 layout_mode = 3

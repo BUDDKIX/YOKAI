@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cm8ms7ufiyi17"]
 
-[ext_resource type="Texture2D" uid="uid://cmjomg3txnqep" path="res://assets/sprites/soembers.png" id="1_6n6ly"]
+[ext_resource type="Texture2D" uid="uid://xhdvqbfbub5r" path="res://assets/sprites/soembers.png" id="1_6n6ly"]
 [ext_resource type="Script" uid="uid://t048hngcnn8d" path="res://scripts/soulembers.gd" id="1_eh8jb"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_eh8jb"]
