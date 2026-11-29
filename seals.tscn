@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c2737kf3dlgs4"]
+
+[ext_resource type="FontFile" uid="uid://dwm5napf7sy8l" path="res://fonts/PixelOperator8.ttf" id="1_c1ykx"]
+[ext_resource type="Texture2D" uid="uid://nm86vqo1p3fr" path="res://assets/sprites/sosealst.png" id="2_c1ykx"]
+
+[node name="seals" type="Control" unique_id=2086847029]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=1282419753]
+layout_mode = 0
+offset_left = 19.0
+offset_top = -9.0
+offset_right = 59.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("1_c1ykx")
+theme_override_font_sizes/font_size = 32
+text = "0"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=840211532]
+position = Vector2(0, -0.5)
+scale = Vector2(2.5, 2.422)
+texture = ExtResource("2_c1ykx")
+region_enabled = true
+region_rect = Rect2(34.01882, 0, 27.421257, 32)
