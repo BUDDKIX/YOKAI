@@ -8,11 +8,21 @@
 
 ## Gameplay
 
-- **Survive** — Navigate platforms and avoid the Fireflowers roaming the dimension.
-- **Collect Soul Embers** — Collect 50 Soul Embers to unlock the escape portal.
-- **Watch Your Seals** — You begin with 3 Seals (player health), which act as your lives. Soul will die permanently after 3 deaths
-- **Find the exit** — Reach the exit portal once it is unlocked to complete the level.
+-## Gameplay
 
+- **Survive** — Navigate platforms and avoid the Fireflowers roaming the dimension.
+
+![YOKAI Gameplay](screenshots/opening.png)
+
+- **Collect Soul Embers** — Gather 50 Soul Embers to unlock the escape portal.
+
+![Soul Embers](screenshots/fireflower.png)
+
+- **Watch Your Seals** — You begin with 3 Seals, which act as your lives. Lose them all and the run ends.
+
+![YOKAI Gameplay](screenshots/morefireflowers.png)
+
+- **Find the Exit** — Reach the escape portal once it is unlocked to complete the level.
 ## Built With
 
 - **Engine:** Godot 4
