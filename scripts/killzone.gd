@@ -1,26 +1,29 @@
 extends Area2D
 
-@onready var timer = $Timer
+@onready var timer: Timer = $Timer
 @onready var game_manager = get_tree().get_first_node_in_group("game_manager")
 
-var triggered = false
+var has_triggered: bool = false
 
-func _on_body_entered(body):
-	if triggered or not body is CharacterBody2D:
+
+func _on_body_entered(body: Node2D) -> void:
+	if has_triggered or not body is CharacterBody2D:
 		return
 
-	triggered = true
-	print("YOU DIED!")
+	has_triggered = true
 	Engine.time_scale = 0.5
 
-	var collider = body.get_node_or_null("CollisionShape2D")
-	if collider:
-		collider.queue_free()
+	# Disable the player's collision shape during the effect.
+	var player_collider = body.get_node_or_null("CollisionShape2D")
+	if player_collider:
+		player_collider.queue_free()
 
 	timer.start()
 
-func _on_timer_timeout():
+
+func _on_timer_timeout() -> void:
 	Engine.time_scale = 1.0
+
 	if game_manager:
 		game_manager.lose_seal()
 	else:

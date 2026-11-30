@@ -8,3 +8,7 @@ export_presets.cfg
 *.translation
 .DS_Store
 Thumbs.db
+.wakatime-project
+build/
+export/
+*.zip

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bg551822p5shp"]
 
 [ext_resource type="FontFile" uid="uid://dwm5napf7sy8l" path="res://fonts/PixelOperator8.ttf" id="1_06t4h"]
-[ext_resource type="Texture2D" uid="uid://dr8vtmp1mss5k" path="res://assets/tiles/underground block.png" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://bmguaro2t1ihj" path="res://assets/tiles/underground block.png" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://dlc2h1g3inegy" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u8w0m"]
@@ -71,7 +71,8 @@ theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_u8w0m")
 theme_override_styles/hover = SubResource("StyleBoxFlat_u8w0m")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_u8w0m")
-text = "Options"
+text = "Credits
+"
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=120743433]
 layout_mode = 2

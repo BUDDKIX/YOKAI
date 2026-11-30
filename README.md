@@ -1,18 +1,35 @@
 # YOKAI
 
-**YOKAI** is a 2D pixel-art platformer built in Godot where you play as a trapped soul trying to escape a glitched dimension.
+*A soul trapped in a glitched dimension. One way out.*
 
-Fireflowers roam the dimension and blocks the path out. Dodge enemies, and collect enough Soul Embers/seals to unlock the escape portal and make it out—without losing all 3 of your seals.
+**YOKAI** is a 2D pixel-art platformer built with Godot. You play as a trapped soul trying to escape a glitched dimension filled with Fireflowers, and scattered Soul Embers.
+
+ collect enough Soul Embers to unlock the escape portal, and find your way out before all three of your Seals(health) are lost.
 
 ## Gameplay
-- **Explore & Survive:** Navigate platforms while avoiding Fireflowers.
-- **Collect Seals:** Gather the required seals scattered across the stage to activate the escape portal.
-- **Limited Lives:** You start with 3 seals (lives). Lose them all and it's Game Over.
+
+- **Survive** — Navigate platforms and avoid the Fireflowers roaming the dimension.
+- **Collect Soul Embers** — Collect 50 Soul Embers to unlock the escape portal.
+- **Watch Your Seals** — You begin with 3 Seals (player health), which act as your lives. Soul will die permanently after 3 deaths
+- **Find the exit** — Reach the exit portal once it is unlocked to complete the level.
 
 ## Built With
-- Godot 4 (GDScript)
-- Aseprite
+
+- **Engine:** Godot 4
+- **Programming:** GDScript
+- **Pixel Art:** Aseprite
+
+## Play the Game
+
+YOKAI is available to play on itch.io.
+
+**[Play YOKAI on itch.io](https://buddkix.itch.io/yokai)**
 
 ## Credits
-- **Game Design, Code & Pixel Art Assets:** Gautam (BUDDKIX)
+
+- **Game Design, Programming & Pixel Art:** Gautam (BUDDKIX)
 - **UI Font:** Brackeys' Platformer Bundle
+
+---
+
+*YOKAI — Find your way out.*

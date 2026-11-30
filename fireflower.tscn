@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bmgcqycgu8je3"]
 
-[ext_resource type="Script" uid="uid://dtogdwsrmnhhx" path="res://fireflower.gd" id="1_b6cku"]
-[ext_resource type="Texture2D" uid="uid://co6tqd3oiqhsd" path="res://assets/sprites/enemy-Sheet.png" id="1_kg11e"]
+[ext_resource type="Script" uid="uid://dtogdwsrmnhhx" path="res://scripts/fireflower.gd" id="1_b6cku"]
+[ext_resource type="Texture2D" uid="uid://bcilwo5p57yb6" path="res://assets/sprites/enemy-Sheet.png" id="1_kg11e"]
 [ext_resource type="PackedScene" uid="uid://crtqvd8r2numy" path="res://killzone.tscn" id="2_1oarm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1oarm"]

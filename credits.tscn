@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://h1foac8h5cq3"]
+
+[ext_resource type="Script" uid="uid://cy151xsuntn0m" path="res://scripts/credits.gd" id="1_g4wvt"]
+[ext_resource type="Texture2D" uid="uid://bmguaro2t1ihj" path="res://assets/tiles/underground block.png" id="2_pjc1l"]
+[ext_resource type="FontFile" uid="uid://dwm5napf7sy8l" path="res://fonts/PixelOperator8.ttf" id="3_j6beo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u8w0m"]
+texture = ExtResource("2_pjc1l")
+modulate_color = Color(0.51718444, 0.5171845, 0.51718444, 1)
+
+[node name="credits" type="Control" unique_id=102943793]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g4wvt")
+
+[node name="Panel" type="Panel" parent="." unique_id=1589685068]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_u8w0m")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2033707260]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 360.0
+offset_top = 240.0
+offset_right = 528.0
+offset_bottom = 349.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1599988, 1.12)
+theme_override_constants/separation = 12
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1432415583]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_j6beo")
+text = "Back"
+
+[node name="Label" type="Label" parent="." unique_id=1878671653]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -197.0
+offset_top = -88.0
+offset_right = 216.0
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_j6beo")
+theme_override_font_sizes/font_size = 50
+text = "Art By Buddkix
+
+font used = Brackeys
+
+Softwares used :
+Godot , Aseprite"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_back_pressed"]
