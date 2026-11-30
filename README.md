@@ -11,6 +11,7 @@
 -## Gameplay
 
 - **Survive** — Navigate platforms and avoid the Fireflowers roaming the dimension.
+-THERES IS NO CHECKPOINT SO TRY NOT TO DIE BWAHAHA
 
 ![YOKAI Gameplay](screenshots/opening.png)
 
